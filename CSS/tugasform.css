@@ -1,0 +1,115 @@
+*{
+    
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+h1{
+    text-align: center;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+form{
+    width: auto;
+    margin: auto;
+    padding: 20px;
+    border: 1px black solid;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    
+   
+
+}
+form label{
+    font-size: 1rem;
+    color: #333;
+}
+form input{
+    width: auto;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+input:focus{
+    border-color:skyblue;
+    outline: none;
+
+}
+button{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(17, 122, 243);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.30s;
+    
+
+}
+button:hover{
+    background-color: salmon;
+}
+
+select{
+    padding: 14px;
+    border-radius: 12px;
+    border: none;
+}
+.name{
+    display: flex;
+    gap: 20px;    
+}
+.first-name, .last-name{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+}
+
+.nomor-telepon label{
+    display: flex;
+    justify-content: space-between;
+}
+.nomor-telepon input{
+    width: 67%;
+}
+
+table{
+    background-color: #f9f9f9;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color:  rgb(17, 122, 243);
+    text-transform: uppercase;
+    color: white;
+}
+tr:hover{
+    background-color: slategray;
+    
+    transition: 0.3s;
+}
+

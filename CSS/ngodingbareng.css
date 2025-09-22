@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+   
+  }
+.container {
+    display: flex;
+    justify-content: space-between;
+    background-color: skyblue;
+    padding: 15px 10px;
+  }
+nav {
+    display: flex;
+}
+
+/*unordered list*/
+
+
+ul {
+   
+    list-style: none;
+    gap: 10px;
+}
+header a {
+    text-decoration: none;
+}
+.main-content section {
+    border: 2px solid black;
+}
+.main-content section li {
+    color: blue;
+}
+.main-content header p {
+    color: red;
+}
+.main-content header li {
+    color: green;
+}
+.container ul {
+    display: flex;
+    gap: 10px;
+}

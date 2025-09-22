@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(235, 230, 135);
+    padding: 15px 10px;
+    
+}
+header ul {
+    display: flex;
+    background-color: aliceblue;
+    gap: 5px;
+    list-style: none;
+    margin-left: 260px;
+}
